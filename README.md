@@ -77,34 +77,6 @@ I believe the best way to learn is to build something real.
 
 AI doesn't replace curiosity. It amplifies what I can create.
 
-## `$ featured_projects`
-
-### 01. PlaySpace
-
-**PlayStation Rental Management System**
-
-A web-based platform concept for managing PlayStation rental services, bookings, gaming stations, and administration.
-
-`Laravel` `PHP` `MySQL`
-
-[View Repository](https://github.com/ZerOG0017/playspace)
-
-### 02. Waste Classification
-
-**Image Processing & Computer Vision**
-
-An image processing project focused on classifying waste into three categories: cans, glass bottles, and plastic bottles.
-
-`Python` `OpenCV` `Computer Vision`
-
-### 03. Flutter Experiments
-
-**Mobile Application Development**
-
-Exploring mobile application development through modular Flutter architecture, reusable components, and separated page structures.
-
-`Flutter` `Dart`
-
 ---
 
 ## `$ github_stats`
